@@ -84,6 +84,22 @@ namespace ciklusok1
 
             Console.WriteLine("-----------------------------------------------");
 
+            Console.WriteLine("Adj meg egy szót: ");
+            string szoHossz = Console.ReadLine();
+            int szamlalo = 0;
+            while (true)
+            {
+                szoHossz = Console.ReadLine();
+                if (szoHossz == "vége")
+                    break;
+
+                if (szoHossz.Length > 5)
+                    szamlalo++;
+            }
+
+            Console.WriteLine($"Összesen {szamlalo} olyan szó volt, amely hosszabb 5 karakternél.");
+
+            Console.WriteLine("-------------------------------------------------------------------");
         }
     }
 }

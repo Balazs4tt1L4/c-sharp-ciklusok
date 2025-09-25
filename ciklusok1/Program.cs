@@ -38,6 +38,52 @@ namespace ciklusok1
                 szam3 = int.Parse(Console.ReadLine());
                 szamok.Add(szam3);
             }
+            if (szamok.Count == 0)
+            {
+                Console.WriteLine("Nincs szám megadva.");
+            }
+            else
+                {
+                    int leggyakoribb = szamok[0], maxDb = 0; // leggyakoribb szám és előfordulásának száma
+                for (int i = 0; i < szamok.Count; i++) // végigmegyünk a listán
+                {
+                        int db = 0;
+                        for (int j = 0; j < szamok.Count; j++)
+                            if (szamok[j] == szamok[i]) db++;
+
+                        if (db > maxDb)
+                        {
+                            maxDb = db;
+                            leggyakoribb = szamok[i];
+                        }
+                    }
+                    Console.WriteLine($"A legtöbbször előforduló szám: {leggyakoribb}");
+                }
+            Console.WriteLine("------------------------------------------------------------");
+
+            List<int> szamok1 = new List<int>();
+            for(int i = 0; i < 10; i++)
+            {
+                Console.WriteLine("Adj meg egy számot: ");
+                int szam4 = int.Parse(Console.ReadLine());
+                szamok1.Add(szam4);
+            }
+            int paros_szamok = 0;
+            int paratlan_szamok = 0;
+
+            for (int i = 0; i < szamok1.Count; i++)
+            {
+                if (szamok1[i] % 2 == 0)
+                    paros_szamok++;
+                else
+                    paratlan_szamok++;
+            }
+
+            Console.WriteLine($"Páros számok száma: {paros_szamok}");
+            Console.WriteLine($"Páratlan számok száma: {paratlan_szamok}");
+
+            Console.WriteLine("-----------------------------------------------");
+
         }
     }
 }

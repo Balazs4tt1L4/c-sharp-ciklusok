@@ -1,0 +1,7 @@
+C:\Users\balazsa\source\repos\ciklusok1\ciklusok1\bin\Debug\ciklusok1.exe.config
+C:\Users\balazsa\source\repos\ciklusok1\ciklusok1\bin\Debug\ciklusok1.exe
+C:\Users\balazsa\source\repos\ciklusok1\ciklusok1\bin\Debug\ciklusok1.pdb
+C:\Users\balazsa\source\repos\ciklusok1\ciklusok1\obj\Debug\ciklusok1.csproj.AssemblyReference.cache
+C:\Users\balazsa\source\repos\ciklusok1\ciklusok1\obj\Debug\ciklusok1.csproj.CoreCompileInputs.cache
+C:\Users\balazsa\source\repos\ciklusok1\ciklusok1\obj\Debug\ciklusok1.exe
+C:\Users\balazsa\source\repos\ciklusok1\ciklusok1\obj\Debug\ciklusok1.pdb

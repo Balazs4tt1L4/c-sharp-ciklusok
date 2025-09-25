@@ -143,6 +143,30 @@ namespace ciklusok1
             }
             Console.WriteLine("-----------------------------------------------");
 
+            for (int i = 0; i < 10; i++)
+            {
+                Console.Write($"Add meg a(z) {i + 1}. számot: ");
+                int szam = int.Parse(Console.ReadLine());
+
+                if (szam > 0)
+                    Console.Write("Pozitív, ");
+                else if (szam < 0)
+                    Console.Write("Negatív, ");
+                else
+                    Console.Write("Nulla, ");
+
+                if (szam % 2 == 0)
+                    Console.Write("páros, ");
+                else
+                    Console.Write("páratlan, ");
+
+                if (szam % 3 == 0)
+                    Console.WriteLine("osztható 3-mal.");
+                else
+                    Console.WriteLine("nem osztható 3-mal.");
+            }
+            Console.WriteLine("-----------------------------------");
+
         }
     }
 }

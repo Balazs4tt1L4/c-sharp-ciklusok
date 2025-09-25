@@ -89,6 +89,7 @@ namespace ciklusok1
             int szamlalo = 0;
             while (true)
             {
+                Console.WriteLine("Adj meg egy szót: ");
                 szoHossz = Console.ReadLine();
                 if (szoHossz == "vége")
                     break;
@@ -100,6 +101,32 @@ namespace ciklusok1
             Console.WriteLine($"Összesen {szamlalo} olyan szó volt, amely hosszabb 5 karakternél.");
 
             Console.WriteLine("-------------------------------------------------------------------");
+
+            int[] szamok2 = new int[5];
+            int osszeg = 0;
+            int darab = 0;
+
+            Console.WriteLine("Add meg a jegyeid: ");
+
+            while (true)
+            {
+                int jegy = int.Parse(Console.ReadLine());
+
+                if (jegy == -1)
+                    break;
+
+                szamok2[jegy - 1]++;
+                osszeg += jegy;
+                darab++;
+            }
+
+
+            double atlag = (double)osszeg / darab;
+
+            Console.WriteLine($"Átlag: {atlag:F2}");
+
+            Console.WriteLine("----------------------------------------------------");
+
         }
     }
 }

@@ -166,6 +166,7 @@ namespace ciklusok1
                     Console.WriteLine("nem osztható 3-mal.");
             }
             Console.WriteLine("-----------------------------------");
+
             string jelszo1 = "";
             string jelszo2 = "";
 
@@ -199,6 +200,36 @@ namespace ciklusok1
             }
 
             Console.WriteLine("Visszafelé: " + visszafele);
+            Console.WriteLine("------------------------------------");
+
+            List<int> szamok5 = new List<int>();
+
+            int db1 = 0;
+
+            for (int i = 1; i <= 10; i++)
+            {
+                for (int j = 1; j <= 10; j++)
+                {
+                    if (i % j == 0)
+                    {
+                        db1++;
+                    }
+                }
+
+                if (db1 <= 2)
+                {
+                    szamok5.Add(i);
+                }
+
+                db1 = 0;
+            }
+
+            foreach (var item in szamok5)
+            {
+                Console.WriteLine(item);
+
+            }
+            Console.WriteLine($"{szamok5.Count} prím szám van.");
 
         }
     }

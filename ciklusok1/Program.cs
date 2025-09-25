@@ -127,6 +127,22 @@ namespace ciklusok1
 
             Console.WriteLine("----------------------------------------------------");
 
+            Console.Write("Adj meg egy számot egytől tízig: ");
+            int szam5 = int.Parse(Console.ReadLine());
+
+
+            Console.WriteLine($"itt a {szam5} szorzótáblája");
+
+            for (int i = 1; i <= 10; i++)
+            {
+                int eredmeny = szam5 * i;
+                if (eredmeny % 3 == 0)
+                {
+                    Console.WriteLine($"{szam5} x {i} = {eredmeny}");
+                }
+            }
+            Console.WriteLine("-----------------------------------------------");
+
         }
     }
 }

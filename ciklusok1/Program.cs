@@ -27,7 +27,17 @@ namespace ciklusok1
             {
                 Console.WriteLine("A két szám egyenlő!");
             }
+            Console.WriteLine("---------------------------------------------------------------------");
 
+            List<int> szamok = new List<int>();
+            Console.WriteLine("Add meg az első számot: ");
+            int szam3 = int.Parse(Console.ReadLine());
+            while (szam3 != 0)
+            {
+                Console.WriteLine("Add meg a következő számot: ");
+                szam3 = int.Parse(Console.ReadLine());
+                szamok.Add(szam3);
+            }
         }
     }
 }
